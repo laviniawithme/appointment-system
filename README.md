@@ -1,50 +1,11 @@
-# Randevu Yönetim Sistemi
+# Appointment Management System (Core)
 
-Profesyonel, ölçeklenebilir randevu yönetim sistemi. Berber, güzellik salonu, masaj salonu ve benzeri işletmeler için tasarlanmıştır.
+This repository contains the backend implementation of a multi-user appointment scheduling system developed in Java. 
 
-## Özellikler
+### Focus Areas
+* **Object-Oriented Design:** Implementing core business logic through inheritance and encapsulation.
+* **Service-Based Logic:** Handling scheduling conflicts and data persistence layers.
+* **Layered Architecture:** Decoupling business rules from the data model.
 
-- ✅ Müşteri yönetimi
-- ✅ Çalışan yönetimi  
-- ✅ Servis yönetimi
-- ✅ Randevu oluşturma
-- ✅ Çakışma kontrolü
-- ✅ Çalışma saati kontrolü
-- ✅ Randevu iptal
-
-## Teknolojiler
-
-- Java 21
-- Clean Architecture
-- SOLID Prensipleri
-
-## Kurulum
-
-```bash
-# Projeyi klonla
-git clone https://github.com/KULLANICI_ADIN/BerberRandevuProject.git
-
-# Derleme
-cd BerberRandevuProject/src
-javac *.java
-
-# Çalıştır
-java DemoApp
-```
-
-## Mimari
-
-- **Model:** Domain sınıfları (Customer, Employee, Service, Appointment)
-- **Business Logic:** BookingSystem
-- **Test:** DemoApp
-
-## Sıradaki Adımlar
-
-- [ ] Spring Boot entegrasyonu
-- [ ] REST API
-- [ ] Frontend (React)
-- [ ] Deployment
-
-## Lisans
-
-MIT License
+### Project Status
+The project is currently focused on core backend logic and data modeling. Further modules for UI and notification services are being planned as part of the development roadmap.
